@@ -1,0 +1,40 @@
+const synonyms = {
+  1: [
+    { question: "Choose the synonym of 'Happy'", options: ["Sad", "Joyful", "Angry", "Tired"], answer: "Joyful" },
+    { question: "Choose the synonym of 'Quick'", options: ["Slow", "Rapid", "Lazy", "Calm"], answer: "Rapid" },
+    { question: "Choose the synonym of 'Big'", options: ["Tiny", "Huge", "Little", "Small"], answer: "Huge" },
+    { question: "Choose the synonym of 'Smart'", options: ["Clever", "Dull", "Weak", "Lazy"], answer: "Clever" },
+    { question: "Choose the synonym of 'Cold'", options: ["Warm", "Hot", "Chilly", "Boiling"], answer: "Chilly" },
+    { question: "Choose the synonym of 'Angry'", options: ["Calm", "Furious", "Peaceful", "Quiet"], answer: "Furious" },
+    { question: "Choose the synonym of 'Beautiful'", options: ["Ugly", "Pretty", "Bad", "Dirty"], answer: "Pretty" },
+    { question: "Choose the synonym of 'Brave'", options: ["Cowardly", "Fearless", "Weak", "Lazy"], answer: "Fearless" },
+    { question: "Choose the synonym of 'Rich'", options: ["Wealthy", "Poor", "Needy", "Cheap"], answer: "Wealthy" },
+    { question: "Choose the synonym of 'Strong'", options: ["Weak", "Powerful", "Thin", "Soft"], answer: "Powerful" },
+  ],
+  2: [
+    { question: "Choose the synonym of 'Tiny'", options: ["Small", "Huge", "Tall", "Wide"], answer: "Small" },
+    { question: "Choose the synonym of 'Fast'", options: ["Rapid", "Slow", "Calm", "Weak"], answer: "Rapid" },
+    { question: "Choose the synonym of 'Lazy'", options: ["Idle", "Active", "Quick", "Brave"], answer: "Idle" },
+    { question: "Choose the synonym of 'Neat'", options: ["Tidy", "Dirty", "Ugly", "Bad"], answer: "Tidy" },
+    { question: "Choose the synonym of 'Sad'", options: ["Joyful", "Unhappy", "Calm", "Excited"], answer: "Unhappy" },
+    { question: "Choose the synonym of 'Hot'", options: ["Cold", "Warm", "Chilly", "Freezing"], answer: "Warm" },
+    { question: "Choose the synonym of 'Wise'", options: ["Foolish", "Intelligent", "Lazy", "Weak"], answer: "Intelligent" },
+    { question: "Choose the synonym of 'Polite'", options: ["Rude", "Courteous", "Angry", "Brutal"], answer: "Courteous" },
+    { question: "Choose the synonym of 'Silent'", options: ["Noisy", "Quiet", "Loud", "Busy"], answer: "Quiet" },
+    { question: "Choose the synonym of 'Safe'", options: ["Dangerous", "Secure", "Risky", "Weak"], answer: "Secure" },
+  ],
+  3: [
+    { question: "Choose the synonym of 'Begin'", options: ["Start", "End", "Finish", "Close"], answer: "Start" },
+    { question: "Choose the synonym of 'Close'", options: ["Shut", "Open", "Far", "Wide"], answer: "Shut" },
+    { question: "Choose the synonym of 'Help'", options: ["Assist", "Ignore", "Hurt", "Stop"], answer: "Assist" },
+    { question: "Choose the synonym of 'Friend'", options: ["Enemy", "Companion", "Stranger", "Foe"], answer: "Companion" },
+    { question: "Choose the synonym of 'Job'", options: ["Work", "Play", "Rest", "Game"], answer: "Work" },
+    { question: "Choose the synonym of 'Old'", options: ["Ancient", "Young", "Modern", "Fresh"], answer: "Ancient" },
+    { question: "Choose the synonym of 'Love'", options: ["Hate", "Affection", "Anger", "Fear"], answer: "Affection" },
+    { question: "Choose the synonym of 'Hard'", options: ["Soft", "Tough", "Weak", "Thin"], answer: "Tough" },
+    { question: "Choose the synonym of 'Bright'", options: ["Dark", "Shiny", "Dim", "Dull"], answer: "Shiny" },
+    { question: "Choose the synonym of 'Clean'", options: ["Dirty", "Pure", "Bad", "Ugly"], answer: "Pure" },
+  ],
+};
+
+export default synonyms;

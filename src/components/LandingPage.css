@@ -1,0 +1,40 @@
+.landing-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: #f9f9f9;
+}
+
+.gradient-text {
+  font-size: 3.5rem;
+  font-weight: bold;
+  text-align: center;
+
+  /* Gradient inside text */
+  background: linear-gradient(90deg, #007cf0, #00dfd8, #ff0080, #ff8c00);
+  background-size: 300%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+
+  /* Optional: Animate gradient */
+  animation: gradient-move 6s infinite linear;
+}
+
+@keyframes gradient-move {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 100% 50%;
+  }
+}
+
+.sub-text {
+  margin-top: 10px;
+  font-size: 1.2rem;
+  color: #333;
+}

@@ -1,0 +1,5 @@
+.levels-container { text-align: center; margin-top: 50px; }
+.levels-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(120px,1fr)); gap: 15px; margin-top: 30px; }
+.level-btn { padding: 15px; font-size: 16px; border-radius: 10px; border: none; cursor: pointer; background-color: #28a745; color: white; font-weight: bold; transition: 0.3s; }
+.level-btn:hover { opacity: 0.8; }
+.level-btn.locked { background-color: #ccc; cursor: not-allowed; }

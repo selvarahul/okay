@@ -1,0 +1,40 @@
+const antonyms = {
+  1: [
+    { question: "Choose the antonym of 'Hot'", options: ["Warm", "Cold", "Cool", "Heat"], answer: "Cold" },
+    { question: "Choose the antonym of 'Big'", options: ["Large", "Huge", "Small", "Tall"], answer: "Small" },
+    { question: "Choose the antonym of 'Happy'", options: ["Joyful", "Sad", "Excited", "Glad"], answer: "Sad" },
+    { question: "Choose the antonym of 'Rich'", options: ["Wealthy", "Poor", "Loaded", "Millionaire"], answer: "Poor" },
+    { question: "Choose the antonym of 'Early'", options: ["Late", "Soon", "Quick", "On-time"], answer: "Late" },
+    { question: "Choose the antonym of 'Fast'", options: ["Quick", "Speedy", "Slow", "Rapid"], answer: "Slow" },
+    { question: "Choose the antonym of 'Strong'", options: ["Powerful", "Weak", "Energetic", "Healthy"], answer: "Weak" },
+    { question: "Choose the antonym of 'Tall'", options: ["Long", "Short", "Huge", "Big"], answer: "Short" },
+    { question: "Choose the antonym of 'Light'", options: ["Dark", "Bright", "Shiny", "Glow"], answer: "Dark" },
+    { question: "Choose the antonym of 'Begin'", options: ["Start", "Open", "Finish", "Commence"], answer: "Finish" },
+  ],
+  2: [
+    { question: "Choose the antonym of 'Love'", options: ["Care", "Hate", "Like", "Respect"], answer: "Hate" },
+    { question: "Choose the antonym of 'Clean'", options: ["Neat", "Dirty", "Clear", "Fresh"], answer: "Dirty" },
+    { question: "Choose the antonym of 'Day'", options: ["Light", "Night", "Morning", "Evening"], answer: "Night" },
+    { question: "Choose the antonym of 'Friend'", options: ["Pal", "Companion", "Enemy", "Mate"], answer: "Enemy" },
+    { question: "Choose the antonym of 'Cold'", options: ["Icy", "Chilly", "Hot", "Cool"], answer: "Hot" },
+    { question: "Choose the antonym of 'Laugh'", options: ["Smile", "Weep", "Giggle", "Joy"], answer: "Weep" },
+    { question: "Choose the antonym of 'Up'", options: ["High", "Down", "Above", "Rise"], answer: "Down" },
+    { question: "Choose the antonym of 'Old'", options: ["Ancient", "Young", "Historic", "Aged"], answer: "Young" },
+    { question: "Choose the antonym of 'Inside'", options: ["Within", "Outside", "Interior", "Inner"], answer: "Outside" },
+    { question: "Choose the antonym of 'Good'", options: ["Nice", "Bad", "Wonderful", "Best"], answer: "Bad" },
+  ],
+  3: [
+    { question: "Choose the antonym of 'Accept'", options: ["Take", "Refuse", "Receive", "Admit"], answer: "Refuse" },
+    { question: "Choose the antonym of 'Beautiful'", options: ["Pretty", "Ugly", "Attractive", "Charming"], answer: "Ugly" },
+    { question: "Choose the antonym of 'Success'", options: ["Failure", "Win", "Victory", "Pass"], answer: "Failure" },
+    { question: "Choose the antonym of 'Happy'", options: ["Glad", "Joyful", "Sad", "Excited"], answer: "Sad" },
+    { question: "Choose the antonym of 'Open'", options: ["Shut", "Close", "Block", "Stop"], answer: "Close" },
+    { question: "Choose the antonym of 'Give'", options: ["Offer", "Donate", "Take", "Present"], answer: "Take" },
+    { question: "Choose the antonym of 'Near'", options: ["Close", "Far", "Next", "Adjacent"], answer: "Far" },
+    { question: "Choose the antonym of 'Alive'", options: ["Living", "Dead", "Active", "Awake"], answer: "Dead" },
+    { question: "Choose the antonym of 'Victory'", options: ["Success", "Defeat", "Win", "Achievement"], answer: "Defeat" },
+    { question: "Choose the antonym of 'Young'", options: ["Old", "Teen", "Fresh", "Juvenile"], answer: "Old" },
+  ],
+};
+
+export default antonyms;

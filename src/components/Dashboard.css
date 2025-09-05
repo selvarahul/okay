@@ -1,0 +1,132 @@
+.dashboard-container {
+  padding: 40px;
+  background: linear-gradient(135deg, #fdfbfb, #ebedee);
+  min-height: 100vh;
+  color: #1e293b;
+  font-family: "Segoe UI", sans-serif;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Header */
+.dashboard-container .dashboard-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.dashboard-container .dashboard-header h1 {
+  font-size: 2.8rem;
+  font-weight: bold;
+  background: linear-gradient(90deg, #6366f1, #10b981);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.dashboard-container .dashboard-header span {
+  color: #4f46e5;
+}
+
+.dashboard-container .dashboard-email {
+  font-size: 1.2rem;
+  color: #475569;
+}
+
+/* Section Title */
+.dashboard-container .topics-section {
+  margin-bottom: 60px;
+}
+
+.dashboard-container .topics-section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: #1e293b;
+  border-left: 6px solid #4f46e5;
+  padding-left: 12px;
+  font-weight: 600;
+}
+
+/* Cards */
+.dashboard-container .topic-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+}
+
+.dashboard-container .topic-card {
+  background: white;
+  padding: 20px;
+  border-radius: 18px;
+  width: 220px;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.dashboard-container .topic-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.dashboard-container .topic-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+  color: #334155;
+}
+
+.dashboard-container .topic-card p {
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+/* Progress Bar */
+.dashboard-container .progress-bar {
+  height: 10px;
+  background: #e2e8f0;
+  border-radius: 8px;
+  margin: 12px 0;
+  overflow: hidden;
+}
+
+.dashboard-container .progress {
+  height: 100%;
+  background: linear-gradient(90deg, #4f46e5, #10b981);
+  border-radius: 8px;
+}
+
+/* Buttons */
+.dashboard-container .view-btn {
+  width: 100%;
+  padding: 8px 0;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  background: #10b981;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.dashboard-container .view-btn:hover {
+  background: #059669;
+}
+
+/* Loading */
+.dashboard-container .loading {
+  text-align: center;
+  font-size: 1.5rem;
+  color: #4f46e5;
+  margin-top: 50px;
+  animation: pulse 1.5s infinite;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse {
+  0% { opacity: 0.4; }
+  50% { opacity: 1; }
+  100% { opacity: 0.4; }
+}

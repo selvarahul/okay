@@ -1,0 +1,53 @@
+.difficulty-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f9fafb, #e0f2fe);
+}
+
+.difficulty-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #1e293b;
+  text-align: center;
+}
+
+.difficulty-subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  color: #475569;
+  text-align: center;
+}
+
+.difficulty-buttons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: 600px;
+}
+
+.difficulty-buttons button {
+  padding: 18px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  background: #f1f5f9;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.difficulty-buttons button:hover {
+  background: linear-gradient(135deg, #3b82f6, #f97316);
+  color: white;
+  transform: scale(1.05);
+}
+
+.difficulty-buttons button:active {
+  transform: scale(0.97);
+}
